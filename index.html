@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foresight Estratégico Goiás 2027</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos Base */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0a09; /* stone-950 */
+            color: #e7e5e4; /* stone-200 */
+        }
+        /* Cor de destaque principal (verde-esmeralda/goiás) */
+        .highlight-text {
+            color: #34d399; /* emerald-400 */
+        }
+        .highlight-bg {
+            background-color: #34d399; /* emerald-400 */
+        }
+        .highlight-border {
+            border-color: #34d399; /* emerald-400 */
+        }
+        
+        /* Estilos dos Botões de Tab */
+        .tab-button {
+            transition: all 0.3s ease;
+            border-bottom-width: 4px;
+            border-color: transparent;
+            color: #a8a29e; /* stone-400 */
+        }
+        .tab-button.active {
+            border-color: #34d399; /* emerald-400 */
+            color: #f5f5f4; /* stone-100 */
+            transform: translateY(-2px);
+        }
+        .tab-button:hover:not(.active) {
+            background-color: #292524; /* stone-800 */
+            color: #e7e5e4; /* stone-200 */
+        }
+        
+        /* Painéis de Conteúdo das Tabs (escondidos por padrão) */
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Animação de Fade-in ao Rolar */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Wrapper Principal -->
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- === SEÇÃO 1: HERO === -->
+        <section class="py-20 text-center fade-in">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
+                Foresight Estratégico <span class="highlight-text">Goiás 2027</span>
+            </h1>
+            <p class="mt-6 text-xl sm:text-2xl font-semibold text-stone-300 max-w-3xl mx-auto">
+                Da Vocação Agroindustrial à <br class="hidden sm:block"> Bio-soberania Digital
+            </p>
+            <p class="mt-4 text-lg text-stone-400 max-w-2xl mx-auto">
+                Uma análise do impacto da IA no perfil industrial de Goiás, revelando um posicionamento único para liderar a transição para uma economia bio-digital.
+            </p>
+        </section>
+
+        <!-- === SEÇÃO 2: O DESAFIO ESTRATÉGICO === -->
+        <section class="py-16 fade-in">
+            <h2 class="text-3xl font-bold text-center text-white mb-4">O Desafio Estratégico Central</h2>
+            <p class="text-center text-stone-400 text-lg mb-12 max-w-3xl mx-auto">
+                A liderança futura de Goiás está condicionada à resolução de um desafio duplo e crítico: um gap de capital humano e um gargalo de infraestrutura.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Card 1: Gap de Talentos -->
+                <div class="bg-stone-900 p-8 rounded-2xl border border-stone-800 shadow-2xl">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-emerald-900 border-2 border-emerald-700 mb-6">
+                        <!-- Ícone: Capelo (Talento/Educação) -->
+                        <svg class="h-8 w-8 text-emerald-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5z" />
+                        </svg>
+                    </div>
+                    <div id="talent-gap-counter" class="text-6xl font-extrabold text-white">487.000</div>
+                    <p class="mt-2 text-2xl font-semibold text-stone-300">O Gap de Talentos</p>
+                    <p class="mt-3 text-base text-stone-400">
+                        É a necessidade de qualificar trabalhadores em ocupações industriais até 2027. (Fonte: Mapa do Trabalho Industrial, CNI/FIEG, 2024-2027).
+                    </p>
+                </div>
+                
+                <!-- Card 2: Gargalo de Conectividade -->
+                <div class="bg-stone-900 p-8 rounded-2xl border border-stone-800 shadow-2xl">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-emerald-900 border-2 border-emerald-700 mb-6">
+                        <!-- Ícone: Sinal Wi-Fi Cortado -->
+                        <svg class="h-8 w-8 text-emerald-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3l18 18M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856a8.25 8.25 0 0113.788 0M1.924 8.674a12 12 0 0119.152 0M12 18.75a.75.75 0 100-1.5.75.75 0 000 1.5z" />
+                        </svg>
+                    </div>
+                    <div class="text-6xl font-extrabold text-white"><span id="connectivity-counter">37</span>%</div>
+                    <p class="mt-2 text-2xl font-semibold text-stone-300">O Gargalo de Conectividade</p>
+                    <p class="mt-3 text-base text-stone-400">
+                        Apenas 37% das áreas rurais de cana-de-açúcar em Goiás possuem cobertura 4G/5G, bloqueando a automação no agronegócio. (Fonte: ConectarAGRO / UFV, 2023-2024).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SEÇÃO 3: A RESPOSTA ESTRATÉGICA (TALENTO) === -->
+        <section class="py-16 fade-in">
+            <h2 class="text-3xl font-bold text-center text-white mb-4">A Resposta: Goiás como Organismo de Aprendizagem</h2>
+            <p class="text-center text-stone-400 text-lg mb-12 max-w-3xl mx-auto">
+                Goiás constrói um ecossistema de aprendizagem em nível estadual, atacando o gap de talentos em um movimento de pinça coordenado.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Card 1: Eixo Privado -->
+                <div class="bg-stone-900 p-8 rounded-2xl border border-stone-800 shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-4 -right-4 h-24 w-24 text-stone-700 opacity-20">
+                        <!-- Ícone: Maleta (Privado/Indústria) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-full w-full">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.05c0 .621-.504 1.125-1.125 1.125H4.875A1.125 1.125 0 013.75 18.2V14.15M12 12.75a.75.75 0 000-1.5H6a.75.75 0 000 1.5h6zM12 15a.75.75 0 000-1.5H6a.75.75 0 000 1.5h6zM12 17.25a.75.75 0 000-1.5H6a.75.75 0 000 1.5h6zM21 9.75a3 3 0 00-3-3H6a3 3 0 00-3 3v.75a3 3 0 003 3h12a3 3 0 003-3v-.75z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 relative z-10">Eixo Privado (FIEG/SENAI)</h3>
+                    <p class="text-lg font-semibold highlight-text mb-3 relative z-10">"Mundo IA FIEG"</p>
+                    <p class="text-stone-400 relative z-10">
+                        Foco na capacitação da força de trabalho industrial e gestores, com trilhas personalizadas, MBAs em Machine Learning e imersão itinerante nos polos de Anápolis, Catalão e Rio Verde.
+                    </p>
+                </div>
+
+                <!-- Card 2: Eixo Público -->
+                <div class="bg-stone-900 p-8 rounded-2xl border border-stone-800 shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-4 -right-4 h-24 w-24 text-stone-700 opacity-20">
+                        <!-- Ícone: Prédio (Público/Governo) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-full w-full">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 relative z-10">Eixo Público (Gov. Goiás)</h3>
+                    <p class="text-lg font-semibold highlight-text mb-3 relative z-10">Programa "Capacita IA"</p>
+                    <p class="text-stone-400 relative z-10">
+                        Foco na capacitação de 2.000 servidores em IA Responsável (em parceria com o Google), criando um ambiente de regulação e fomento inteligente alinhado à Lei GO.IA.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SEÇÃO 4: MACROTENDÊNCIAS APLICADAS (INTERATIVO) === -->
+        <section class="py-16 fade-in">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">Macrotendências Globais Aplicadas a Goiás</h2>
+            
+            <!-- Botões de Navegação (Tabs) -->
+            <div class="flex flex-col sm:flex-row justify-center border-b border-stone-700 mb-10">
+                <button class="tab-button active text-lg font-semibold py-4 px-6 sm:px-10" data-tab="tecnocracia">
+                    TECNOCRACIA
+                </button>
+                <button class="tab-button text-lg font-semibold py-4 px-6 sm:px-10" data-tab="robotecnia">
+                    ROBOTECNIA
+                </button>
+                <button class="tab-button text-lg font-semibold py-4 px-6 sm:px-10" data-tab="sensorium">
+                    SENSORIUM
+                </button>
+            </div>
+
+            <!-- Conteúdo das Tabs -->
+            <div class="relative">
+                
+                <!-- Painel 1: Tecnocracia -->
+                <div id="tab-tecnocracia" class="tab-content active">
+                    <div class="grid grid-cols-1 gap-10 items-center">
+                        <div>
+                            <h3 class="text-3xl font-bold text-white mb-4">Tecnocracia: A Vantagem Geopolítica Digital</h3>
+                            <p class="text-stone-400 text-lg mb-6">
+                                Goiás se posiciona para vencer na nova disputa por soberania digital, onde energia limpa e regulação inteligente são os insumos críticos.
+                            </p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">1</span>
+                                    <span class="text-stone-300"><strong class="text-white">Vanguarda Regulatória (Lei GO.IA):</strong> Cria segurança jurídica imediata para investimentos, com foco em IA Aberta e *sandboxes* estaduais. (Fonte: Lei GO.IA, 2024).</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">2</span>
+                                    <span class="text-stone-300"><strong class="text-white">Vantagem Energética (Biometano):</strong> Atrai *Big Techs* (Google, Amazon) com energia limpa e estável, criando uma simbiose única: Agro > Biometano > IA > Agro 4.0. (Fonte: Sec. Ind. e Comércio, 2024).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painel 2: Robotecnia -->
+                <div id="tab-robotecnia" class="tab-content">
+                    <div class="grid grid-cols-1 gap-10 items-center">
+                        <div>
+                            <h3 class="text-3xl font-bold text-white mb-4">Robotecnia: A Automação Desequilibrada</h3>
+                            <p class="text-stone-400 text-lg mb-6">
+                                A automação é uma necessidade operacional para Goiás (pelo gap de 487.000 talentos), mas ela opera de forma desequilibrada, presa no gargalo da conectividade.
+                            </p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">1</span>
+                                    <span class="text-stone-300"><strong class="text-white">Realidade Industrial:</strong> A automação já é máxima nos polos Automotivo (Catalão) e Farmoquímico (Anápolis), impulsionando a produtividade.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">2</span>
+                                    <span class="text-stone-300"><strong class="text-white">O Círculo Vicioso:</strong> O Agro (setor chave) precisa de automação (Robotecnia), que depende de 5G. Mas os 37% de cobertura bloqueiam a solução, agravando o gap de mão de obra.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painel 3: Sensorium -->
+                <div id="tab-sensorium" class="tab-content">
+                    <div class="grid grid-cols-1 gap-10 items-center">
+                        <div>
+                            <h3 class="text-3xl font-bold text-white mb-4">Sensorium: O Ecossistema de Saúde e Bio-interface</h3>
+                            <p class="text-stone-400 text-lg mb-6">
+                                Na fusão dos sentidos com o digital, Goiás se revela um líder global em *health tech* e genômica, na vanguarda da Saúde de Precisão.
+                            </p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">1</span>
+                                    <span class="text-stone-300"><strong class="text-white">Liderança em Deep Tech:</strong> *Cases* como a GONexter (Anápolis) usam IA e fluorescência para "sentir" o câncer em cirurgias, e a BioUs (Goiânia) usa nanocápsulas para entrega de fármacos.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="flex-shrink-0 flex items-center justify-center h-6 w-6 rounded-full bg-emerald-500 text-emerald-900 font-bold mr-3 mt-1 text-sm">2</span>
+                                    <span class="text-stone-300"><strong class="text-white">Infraestrutura de P&D:</strong> O investimento de R$ 15 Milhões da FAPEG no Centro de Excelência em Genômica (CeGGen) alimenta a próxima geração de inovações em fármacos e agro de precisão. (Fonte: FAPEG, 2024).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- === SEÇÃO 5: CONCLUSÃO / CHAMADO À AÇÃO === -->
+        <section class="py-16 fade-in">
+            <h2 class="text-3xl font-bold text-center text-white mb-4">O Chamado à Ação Estratégico</h2>
+            <p class="text-center text-stone-400 text-lg mb-12 max-w-3xl mx-auto">
+                Para consolidar a liderança como polo de Bio-soberania Digital, as ações devem se concentrar em três eixos inequívocos.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Ação 1: Infraestrutura -->
+                <div class="group bg-stone-900 p-8 rounded-2xl border-2 border-emerald-800 shadow-xl transform transition duration-300 hover:scale-105 hover:border-emerald-600">
+                    <span class="text-emerald-400 font-bold text-sm uppercase tracking-wider">Ação 1 (Curto Prazo)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">Infraestrutura</h3>
+                    <p class="text-stone-400">
+                        Tratar o gargalo da conectividade rural (37%) como a prioridade de infraestrutura **número um** do estado, para destravar a "Robotecnia" no agronegócio.
+                    </p>
+                    <p class="text-emerald-300 text-sm mt-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100"><strong>Insight:</strong> A automação (Robotecnia) é a única solução para o gap de mão de obra, e a conectividade é o seu alicerce.</p>
+                </div>
+                
+                <!-- Ação 2: Talento -->
+                <div class="group bg-stone-900 p-8 rounded-2xl border-2 border-emerald-800 shadow-xl transform transition duration-300 hover:scale-105 hover:border-emerald-600">
+                    <span class="text-emerald-400 font-bold text-sm uppercase tracking-wider">Ação 2 (Médio Prazo)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">Talento</h3>
+                    <p class="text-stone-400">
+                        Acelerar e escalar as iniciativas "Mundo IA FIEG" e "Capacita IA", conectando-as diretamente às demandas dos polos industriais e de inovação.
+                    </p>
+                    <p class="text-emerald-300 text-sm mt-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100"><strong>Insight:</strong> O talento é o pilar da "Tecnocracia". A qualificação em IA cria uma vantagem competitiva humana que atrai capital.</p>
+                </div>
+                
+                <!-- Ação 3: Governança -->
+                <div class="group bg-stone-900 p-8 rounded-2xl border-2 border-emerald-800 shadow-xl transform transition duration-300 hover:scale-105 hover:border-emerald-600">
+                    <span class="text-emerald-400 font-bold text-sm uppercase tracking-wider">Ação 3 (Longo Prazo)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">Governança</h3>
+                    <p class="text-stone-400">
+                        Usar a Lei GO.IA agressivamente como ferramenta de *diplomacia tecnológica* para consolidar a atração de *data centers* e centros de P&D.
+                    </p>
+                    <p class="text-emerald-300 text-sm mt-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100"><strong>Insight:</strong> A regulação ágil (Lei GO.IA) transforma um passivo (burocracia) em um ativo (segurança jurídica) para investimentos globais.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === FOOTER === -->
+        <footer class="py-10 text-center text-stone-500 fade-in">
+            Baseado no "Foresight Estratégico Goiás 2027: Da Vocação Agroindustrial à Bio-soberania Digital".
+            <br>
+            <strong>Elaborado por: Antonio Balduino Neto</strong> - Especialista em Foresight Estratégico e Design de Futuros
+        </footer>
+
+    </div> <!-- Fim do Wrapper Principal -->
+
+    <!-- === JAVASCRIPT === -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // --- LÓGICA DO SISTEMA DE TABS ---
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetTab = button.getAttribute('data-tab');
+
+                    // Atualiza botões
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    button.classList.add('active');
+
+                    // Atualiza conteúdo
+                    tabContents.forEach(content => {
+                        if (content.id === `tab-${targetTab}`) {
+                            content.classList.add('active');
+                        } else {
+                            content.classList.remove('active');
+                        }
+                    });
+                });
+            });
+
+            // --- LÓGICA DO CONTADOR ANIMADO ---
+            function animateValue(element, start, end, duration) {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    const currentValue = Math.floor(progress * (end - start) + start);
+                    element.innerHTML = currentValue.toLocaleString('pt-BR');
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    }
+                };
+                window.requestAnimationFrame(step);
+            }
+
+            const talentCounter = document.getElementById('talent-gap-counter');
+            const connectivityCounter = document.getElementById('connectivity-counter');
+
+            // --- LÓGICA DO INTERSECTION OBSERVER (ANIMAÇÃO AO ROLAR) ---
+            const fadeInElements = document.querySelectorAll('.fade-in');
+            
+            const observerOptions = {
+                root: null, // viewport
+                rootMargin: '0px',
+                threshold: 0.1 // 10% do elemento visível
+            };
+
+            let countersAnimated = false;
+
+            const observerCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in-visible');
+                        
+                        // Animar contadores apenas uma vez quando a seção deles se torna visível
+                        if (entry.target.contains(talentCounter) && !countersAnimated) {
+                            animateValue(talentCounter, 0, 487000, 2000);
+                            animateValue(connectivityCounter, 0, 37, 1500);
+                            countersAnimated = true;
+                        }
+
+                        observer.unobserve(entry.target); // Para a animação não repetir
+                    }
+                });
+            };
+
+            const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+            fadeInElements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
